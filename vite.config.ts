@@ -3,7 +3,7 @@ import { defineConfig } from 'vitest/config';
 
 export default defineConfig({
   plugins: [react()],
-base: '/4.2.2.veggie-shop-redux-/',
+base: process.env.VERCEL ? '/' : '/4.2.2.veggie-shop-redux-/',
   test: {
     globals: true,
     environment: 'jsdom',
